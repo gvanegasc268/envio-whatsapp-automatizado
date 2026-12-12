@@ -1,0 +1,8 @@
+{
+  "nombre": "invitacion_evento",
+  "idioma": "es",
+  "categoria": "UTILITY",
+  "columna_imagen": "archivo_qr",
+  "cuerpo": "Hola, {{1}}. Tu cupo en *{{2}}* está confirmado.\n\nFecha: {{3}}\nCódigo: {{4}}\n\nPresenta el QR de este mensaje en el ingreso. El código es personal e intransferible.",
+  "parametros": ["nombre", "evento", "fecha", "codigo"]
+}
